@@ -3,8 +3,7 @@
 
 A brief description of what this project does and who it's for
 
-
-
+ MATEO EMUALTOR fast and strong for modest GPUs
 
 > [!WARNING]
 > **Experimental software.** Mateo Emulator is an early, in-development
@@ -30,7 +29,7 @@ Not affiliated with Nintendo. No games, firmware or keys are included.
   Donkey Kong Bananza and Mario Kart World
 
 ## Requirements
-- Windows 10/11 x64
+- Windows 10/11 x64 linux macos andoird
 - Vulkan 1.3+ GPU (tested on NVIDIA MX130 2 GB)
 - Firmware, keys and games dumped from your own console
 
@@ -40,7 +39,7 @@ Not affiliated with Nintendo. No games, firmware or keys are included.
 | Super Mario Bros. Wonder | 60 FPS, no issues |
 | Tears of the Kingdom | 26–30 FPS, few visual glitches |
 | Donkey Kong Bananza | 14–20 FPS |
-| Splatoon Raiders | Online play working |
+| Splatoon Raiders | 60fps+Online play working |
 
 ## Known limitations
 - Experimental: bugs, crashes and incomplete features are expected.
