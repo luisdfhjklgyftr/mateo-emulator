@@ -29,7 +29,7 @@ Not affiliated with Nintendo. No games, firmware or keys are included.
   Donkey Kong Bananza and Mario Kart World
 
 ## Requirements
-- Windows 10/11 x64 linux macos andoird
+- Windows 10/11 x64 
 - Vulkan 1.3+ GPU (tested on NVIDIA MX130 2 GB)
 - Firmware, keys and games dumped from your own console
 
